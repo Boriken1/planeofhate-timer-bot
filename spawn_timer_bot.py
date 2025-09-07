@@ -6,7 +6,8 @@ from datetime import datetime, timedelta
 # -------------------------
 # CONFIG (edit these!)
 # -------------------------
-TOKEN = "MTQxMzU0NjY2Mzc0OTg4MTkxNg.GBdwJZ.10b1lLef3KsxlxU2JDYydz_dufDGuKDg-jx5WY"             # 👈 paste your bot token here
+import os
+TOKEN = os.getenv("TOKEN")            # 👈 paste your bot token here
 GUILD_ID = 1327115568926560296        # 👈 replace with your server ID
 CHANNEL_ID = 1413559972025073924      # 👈 replace with your #spawn-timers channel ID
 PIN_EMBED = True                     # keep a single pinned dashboard message
@@ -172,3 +173,4 @@ async def clearall_cmd(ctx):
 # RUN
 # -------------------------
 bot.run(TOKEN)
+
